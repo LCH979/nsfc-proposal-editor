@@ -1,0 +1,4 @@
+interface:
+  display_name: "国自然申请书精修"
+  short_description: "核对科学问题、证据与研究方案，逐句说明修改理由和需作者确认之处"
+  default_prompt: "请用 $nsfc-proposal-editor 检查我提供的申请书片段，先指出最影响理解的问题，再给出保留原意和证据强度的局部修改建议。"
